@@ -1,7 +1,7 @@
 # Ex03 Time Table
 ## Date: 8.12.2026
 ## Ref No: 26017412
-.
+
 ## AIM
 To write a html webpage page to display your slot timetable.
 
