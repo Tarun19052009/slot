@@ -223,7 +223,7 @@ Execute the program using runserver command.
 '''
 
 ## OUTPUT
-<img width="1806" height="746" alt="timetable" src="https://github.com/user-attachments/assets/8bac2461-7c8f-48ec-ac1a-21726ad321c4" />
+
 
 
 ## RESULT
